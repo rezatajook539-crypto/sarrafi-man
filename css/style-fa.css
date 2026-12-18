@@ -45,7 +45,7 @@ h1, h2 { font-weight: 500; line-height: 1.4; }
 .hero {
   background:
     linear-gradient(270deg, rgba(18,16,16,0.92) 0%, rgba(18,16,16,0.55) 45%, rgba(18,16,16,0) 75%),
-    url(../pic/BANNER.png) center / cover ; /* عکس شماره 1 */
+    url(../pic/banner.png) center / cover ; /* عکس شماره 1 */
 }
 
 /* نوشته‌ی کنار هیرو به سمت چپ می‌رود */
